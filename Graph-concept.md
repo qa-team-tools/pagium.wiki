@@ -1,4 +1,4 @@
-We reccommend using graph concept and direct mapping on DOM document
+We reccommend use to graph concept and direct mapping on DOM document
 
 ## For example
 
