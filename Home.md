@@ -1,3 +1,9 @@
+## Installation
+
+```
+pip install pagium
+```
+
 ## Table of contents
 
 * [Web drivers](https://github.com/oztqa/pagium/wiki/Web-drivers)
