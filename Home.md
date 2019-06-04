@@ -1,5 +1,6 @@
 ## Requrements
 * python 3.6 and greater
+* OS independent 
 
 ## Installation
 
