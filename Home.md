@@ -10,7 +10,7 @@ pip install pagium
 * [Page usage](https://github.com/oztqa/pagium/wiki/Page-usage)
 * [Page element usage](https://github.com/oztqa/pagium/wiki/Page-element-usage)
 * [Web element control](https://github.com/oztqa/pagium/wiki/Web-element-control)
-* Graph concept
+* [Graph concept](https://github.com/oztqa/pagium/wiki/Graph-concept)
 * Asserts
 * Pytest usage
 * Nose usage
