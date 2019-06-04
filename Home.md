@@ -9,7 +9,7 @@ pip install pagium
 * [Web drivers](https://github.com/oztqa/pagium/wiki/Web-drivers)
 * [Page usage](https://github.com/oztqa/pagium/wiki/Page-usage)
 * [Page element usage](https://github.com/oztqa/pagium/wiki/Page-element-usage)
-* Web element control
+* [Web element control](https://github.com/oztqa/pagium/wiki/Web-element-control)
 * Graph concept
 * Asserts
 * Pytest usage
