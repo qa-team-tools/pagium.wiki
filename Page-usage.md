@@ -1,6 +1,6 @@
 ## Simple usage
 
-```
+```python
 from pagium import Page
 
 page = Page(wd, 'http://project-host')
@@ -14,7 +14,7 @@ page.open()
 You can relate page class to URL path and use base project URL when instance to create.
 In example will be opened `http://project-host/url/path/here`
 
-```
+```python
 from pagium import Page
 
 class MyPage(Page):
@@ -28,7 +28,7 @@ page.open()
 
 In example will be opened `http://project-host/url/path/here`
 
-```
+```python
 from pagium import Page
 
 class MyPage(Page):
@@ -42,7 +42,7 @@ page.open()
 
 In this case will be called `open` and `close` methods of page class
 
-```
+```python
 from pagium import Page
 
 with Page(wd, 'http://project-host') as page:
