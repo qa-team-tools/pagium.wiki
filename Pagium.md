@@ -2,7 +2,7 @@
 
 * [Web drivers](https://github.com/oztqa/pagium/wiki/Web-drivers)
 * [Page usage](https://github.com/oztqa/pagium/wiki/Page-usage)
-* Page element
+* [Page element usage](https://github.com/oztqa/pagium/wiki/Page-element-usage)
 * Web element control
 * Graph concept
 * Asserts
