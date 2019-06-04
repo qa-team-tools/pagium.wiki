@@ -1,8 +1,9 @@
 * [Web drivers](https://github.com/oztqa/pagium/wiki/Web-drivers)
-* Page usage
+* [Page usage](https://github.com/oztqa/pagium/wiki/Page-usage)
 * Page element
 * Web element control
 * Graph concept
+* Asserts
 * Pytest usage
 * Nose usage
 * Simple unit test usage
