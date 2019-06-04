@@ -1,12 +1,14 @@
 ## matchers.has_text
 
+All matchers try to assert condition for timeout in seconds, by default timeout is 30.
+
 ### On page
 
 ```
 from hamcrest import assert_that
 from pagium.matchers import has_text
 
-assert_that(page, has_text('some text'))
+assert_that(page, has_text('some text', timeout=10, delay=0.5))
 ```
 
 ### On element
