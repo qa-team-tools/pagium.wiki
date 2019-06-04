@@ -6,10 +6,13 @@ We reccommend use direct mapping on DOM document
 from pagium import Page, PageElement, WebElement, By, controls
 
 class MyPage(Page):
+
     __path__ = '/'
 
     class Header(WebElement):
+
         class AuthForm(WebElement):
+
             username = PageElement(controls.Input, by=By.NAME, value='username')
             password = PageElement(controls.Input, by=By.NAME, value='password')
             submit = PageElement(by=By.TAG_NAME, value='button')
