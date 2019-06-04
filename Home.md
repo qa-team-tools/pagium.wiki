@@ -1,3 +1,6 @@
+## Requrements
+* python 3.6 and greater
+
 ## Installation
 
 ```
