@@ -1,5 +1,3 @@
-# Table of contents
-
 * Web drivers
 * Page usage
 * Page element
