@@ -2,7 +2,7 @@
 
 For find one element
 
-```
+```python
 from pagium import Page, PageElement, By
 
 class MyPage(Page):
@@ -16,7 +16,7 @@ with MyPage(wd, 'http://project') as page:
 
 For find list of elements
 
-```
+```python
 class MyPage(Page):
     my_element_text = PageElement(by=By.NAME, value='name', is_list=True)
 ```
@@ -25,7 +25,7 @@ class MyPage(Page):
 
 You can use hook callback for prepare result from descriptor
 
-```
+```python
 class MyPage(Page):
     my_element_text = PageElement(by=By.NAME, value='name', hook=lambda we: we.text)
 ```
