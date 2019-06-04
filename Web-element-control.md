@@ -31,9 +31,9 @@ with MyPage(wd, 'http://project') as page:
 
 ### controls.Checkbox
 
-* `is_checked` **method** return True if checkbox is checked or False
-* `check` **method** check checkbox if not checked
-* `uncheck` **method** uncheck checkbox if checked
+* `is_checked` **method** return True if checkbox is checked or False `is_checked()`
+* `check` **method** check checkbox if not checked `check()`
+* `uncheck` **method** uncheck checkbox if checked `uncheck()`
 
 ## Custom control
 
