@@ -281,7 +281,7 @@ pytest --implicitly-wait 15 --window-size 1360x1020 ...
 
 ### Local run with VNC debug
 ```bash
-docker run -d --name selenium -p 4444:4444 -p 5900:5900 selenium/standalone-chrome-debug:3.141.59-antimony
+docker run -d --name selenium --net host selenium/standalone-chrome-debug:3.141.59-antimony
 ```
 
 ```bash
