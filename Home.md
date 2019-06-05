@@ -16,6 +16,4 @@ pip install pagium
 * [Web element control](https://github.com/oztqa/pagium/wiki/Web-element-control)
 * [Graph concept](https://github.com/oztqa/pagium/wiki/Graph-concept)
 * [Asserts](https://github.com/oztqa/pagium/wiki/Asserts)
-* Pytest usage
-* Nose usage
-* Simple unit test usage
+* [Pytest usage](https://github.com/oztqa/pagium/wiki/Pytest-usage)
