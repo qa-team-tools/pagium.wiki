@@ -1,6 +1,19 @@
 We reccommend use direct mapping on DOM document
 
 ## For example
+```html
+<html>
+    <body>
+        <div class="header-wrapper container">
+            <form id="auth">
+                <input name="login">
+                <input name="password">
+                <button>Submit</button>
+            <form>
+        </div>
+    </body>
+</html>
+```
 
 ```python
 from pagium import Page, PageElement, WebElement, By, controls
