@@ -15,7 +15,7 @@ class MyPage(Page):
 
             username = PageElement(controls.Input, by=By.NAME, value='username')
             password = PageElement(controls.Input, by=By.NAME, value='password')
-            submit = PageElement(by=By.TAG_NAME, value='button')
+            submit = PageElement(by=By.TAG_NAME, value='button', hook=lambda we: we.click)
 
         auth_form = PageElement(AuthForm, by=By.TAG_NAME, value='form')
 
@@ -24,5 +24,5 @@ class MyPage(Page):
 with MyPage(wd, 'http://project') as page:
     page.header.auth_form.username.fill('username')
     page.header.auth_form.password.fill('password')
-    page.header.auth_form.submit.click()
+    page.header.auth_form.submit()
 ```
