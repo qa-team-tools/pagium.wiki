@@ -2,11 +2,11 @@ All matchers try to assert condition for timeout in seconds, by default timeout 
 
 ## matchers.has_text
 arguments:
-* text `string`
+* **text** `string`
 
 keyword arguments:
-* timeout `int, float` timeout in secods
-* delay `int, float` sleep between tries
+* **timeout** `int, float` timeout in secods
+* **delay** `int, float` sleep between tries
 
 ### On page
 
@@ -28,8 +28,8 @@ assert_that(page.some_element, has_text('some text'))
 
 ## matchers.element_exists
 keyword arguments:
-* timeout `int, float` timeout in secods
-* delay `int, float` sleep between tries
+* **timeout** `int, float` timeout in secods
+* **delay** `int, float` sleep between tries
 
 ```
 from hamcrest import assert_that
@@ -40,11 +40,11 @@ assert_that(page.some_element, element_exists())
 
 ## matchers.url_path_equal
 arguments:
-* url_path `string`
+* **url_path** `string`
 
 keyword arguments:
-* timeout `int, float` timeout in secods
-* delay `int, float` sleep between tries
+* **timeout** `int, float` timeout in secods
+* **delay** `int, float` sleep between tries
 
 ```
 from hamcrest import assert_that
@@ -55,11 +55,11 @@ assert_that(wd_or_page, url_path_equal('/some/url/path'))
 
 ## matchers.url_path_contains
 arguments:
-* url_path_part `string`
+* **url_path_part** `string`
 
 keyword arguments:
-* timeout `int, float` timeout in secods
-* delay `int, float` sleep between tries
+* **timeout** `int, float` timeout in secods
+* **delay** `int, float` sleep between tries
 
 ```
 from hamcrest import assert_that
@@ -70,11 +70,11 @@ assert_that(wd_or_page, url_path_contains('/path'))
 
 ## matchers.match_regexp
 arguments:
-* regexp `string`
+* **regexp** `string`
 
 keyword arguments:
-* timeout `int, float` timeout in secods
-* delay `int, float` sleep between tries
+* **timeout** `int, float` timeout in secods
+* **delay** `int, float` sleep between tries
 
 ### On page
 
