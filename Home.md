@@ -14,6 +14,7 @@ pip install pagium
 * [Page usage](https://github.com/oztqa/pagium/wiki/Page-usage)
 * [Page element usage](https://github.com/oztqa/pagium/wiki/Page-element-usage)
 * [Web element control](https://github.com/oztqa/pagium/wiki/Web-element-control)
+* [Hooks](https://github.com/oztqa/pagium/wiki/Hooks)
 * [Graph concept](https://github.com/oztqa/pagium/wiki/Graph-concept)
 * [Asserts](https://github.com/oztqa/pagium/wiki/Asserts)
 * [Pytest usage](https://github.com/oztqa/pagium/wiki/Pytest-usage)
