@@ -16,7 +16,7 @@ We reccommend use direct mapping on DOM document
 ```
 
 ```python
-from pagium import Page, PageElement, WebElement, By, controls
+from pagium import Page, PageElement, WebElement, By, controls, hooks
 
 class MyPage(Page):
 
@@ -28,7 +28,7 @@ class MyPage(Page):
 
             username = PageElement(controls.Input, by=By.NAME, value='username')
             password = PageElement(controls.Input, by=By.NAME, value='password')
-            submit = PageElement(by=By.TAG_NAME, value='button', hook=lambda we: we.click)
+            submit = PageElement(by=By.TAG_NAME, value='button', hook=hooks.ClickActionHook)
 
         auth_form = PageElement(AuthForm, by=By.TAG_NAME, value='form')
 
