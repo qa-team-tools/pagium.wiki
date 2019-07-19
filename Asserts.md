@@ -37,6 +37,17 @@ from pagium.matchers import element_exists
 
 assert_that(page.some_element, element_exists())
 ```
+## matchers.element_not_exists
+keyword arguments:
+* **timeout** `int, float` timeout in secods
+* **delay** `int, float` sleep between tries
+
+```
+from hamcrest import assert_that
+from pagium.matchers import element_not_exists
+
+assert_that(page.some_element, element_not_exists())
+```
 
 ## matchers.url_path_equal
 arguments:
