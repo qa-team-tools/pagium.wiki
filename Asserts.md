@@ -104,3 +104,19 @@ from pagium.matchers import match_regexp
 
 assert_that(page.some_element, match_regexp('[a-z]+'))
 ```
+
+## matchers.tag_attribute_equal
+arguments:
+* **attribute_name** `string`
+* **value** `string`
+
+keyword arguments:
+* **timeout** `int, float` timeout in secods
+* **delay** `int, float` sleep between tries
+
+```
+from hamcrest import assert_that
+from pagium.matchers import tag_attribute_equal
+
+assert_that(page.some_element, tag_attribute_equal('attribute name', 'attribute value'))
+```
