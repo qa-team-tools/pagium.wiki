@@ -158,9 +158,12 @@ def browser(selenium_tcp: str,
             load_page_timeout: int,
             window_size: str,
             script_timeout: int):
+    opt = Options()
+    opt.set_capability('browserName', browser_name)
+    
     driver = Remote(
         command_executor=f'http://{selenium_tcp}/wd/hub',
-        desired_capabilities={'browserName': browser_name},
+        options=opt,
         polling_timeout=polling_timeout,
         polling_delay=polling_delay,
     )
