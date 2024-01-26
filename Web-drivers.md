@@ -23,6 +23,20 @@ or disabled
 with wd.disable_polling():
     pass
 ```
+## PagiumDriverMixin
+
+If you need a custom web driver, you can create it using PagiumDriverMixin.
+Example:
+
+```python
+from pagium import PagiumDriverMixin
+from selenium.webdriver import (
+    Chrome as _Chrome
+)
+
+class Chrome(PagiumDriverMixin, _Chrome):
+    pass
+```
 
 ## Library facade
 
