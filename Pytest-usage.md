@@ -14,6 +14,8 @@ from logging.config import dictConfig
 import pytest
 from _pytest.config import Parser
 from _pytest.fixtures import SubRequest
+from selenium.webdriver.chrome.options import Options
+
 from pagium import Remote
 
 pytest_plugins = ['pages']
