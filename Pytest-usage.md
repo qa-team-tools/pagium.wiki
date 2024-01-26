@@ -12,8 +12,6 @@
 from logging.config import dictConfig
 
 import pytest
-from _pytest.config import Parser
-from _pytest.fixtures import SubRequest
 from selenium.webdriver.chrome.options import Options
 
 from pagium import Remote
@@ -35,7 +33,7 @@ DEFAULT_SCRIPT_TIMEOUT = 15
 DEFAULT_WINDOW_SIZE = '1360x1020'
 
 
-def pytest_addoption(parser: Parser):
+def pytest_addoption(parser):
     """
     Add options here
     """
@@ -102,52 +100,52 @@ def pytest_addoption(parser: Parser):
 
 
 @pytest.fixture('session')
-def is_debug(request: SubRequest):
+def is_debug(request):
     return request.config.getoption('--debug')
 
 
 @pytest.fixture('session')
-def project_url(request: SubRequest):
+def project_url(request):
     return request.config.getoption('--project-url')
 
 
 @pytest.fixture('session')
-def selenium_tcp(request: SubRequest):
+def selenium_tcp(request):
     return request.config.getoption('--selenium-tcp')
 
 
 @pytest.fixture('session')
-def browser_name(request: SubRequest):
+def browser_name(request):
     return request.config.getoption('--browser-name')
 
 
 @pytest.fixture('session')
-def polling_timeout(request: SubRequest):
+def polling_timeout(request):
     return request.config.getoption('--polling-timeout')
 
 
 @pytest.fixture('session')
-def polling_delay(request: SubRequest):
+def polling_delay(request):
     return request.config.getoption('--polling-delay')
 
 
 @pytest.fixture('session')
-def implicitly_wait(request: SubRequest):
+def implicitly_wait(request):
     return request.config.getoption('--implicitly-wait')
 
 
 @pytest.fixture('session')
-def load_page_timeout(request: SubRequest):
+def load_page_timeout(request):
     return request.config.getoption('--load-page-timeout')
 
 
 @pytest.fixture('session')
-def window_size(request: SubRequest):
+def window_size(request):
     return request.config.getoption('--window-size')
 
 
 @pytest.fixture('session')
-def script_timeout(request: SubRequest):
+def script_timeout(request):
     return request.config.getoption('--script-timeout')
 
 
