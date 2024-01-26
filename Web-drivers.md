@@ -27,8 +27,4 @@ with wd.disable_polling():
 ## Library facade
 
 * **pagium.Remote** remote web driver `from pagium import Remote`
-* **pagium.Chrome** local chrome driver `from pagium import Chrome`
-* **pagium.Firefox** local firefox driver `from pagium import Firefox`
-* **pagium.PhantomJS** local phantomjs driver `from pagium import PhantomJS`
-* **pagium.Opera** local opera driver `from pagium import Opera`
-* **pagium.Safari** local safari driver `from pagium import Safari`
+* **pagium.PagiumDriverMixin** local driver creater `from pagium import PagiumDriverMixin`
